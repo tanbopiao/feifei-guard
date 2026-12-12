@@ -19,6 +19,10 @@ node check.js templates/finance-payment "这批货款分六次结算，每次8�
 
 复制流程：选模板 → 用企业制度定制规则 → 红蓝对抗打到达标（用 [liangyi-gates](https://github.com/tanbopiao/liangyi-gates) 校准）→ 上线。
 
+## 📰 朏朏上岗记（2026-12-12）
+
+朏朏从「报销守账员」升级为体系全能代言人：496 条骗术话术、红队 116/116 全拦零误伤、线上引擎 32/32 对拍、每小时进化一班。完整故事见 [朏朏上岗记](https://www.huodouai.com/whitepaper/feifei-ambassador-20261212.html)，实战站点：[报销保卫战 · RBGS](https://www.huodouai.com/competitions/rbgs/)。
+
 License: Apache-2.0
 
 ## 🌐 智能体生态社区
